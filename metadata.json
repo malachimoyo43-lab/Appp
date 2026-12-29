@@ -1,0 +1,6 @@
+{
+  "name": "Vusani Sound Recorder",
+  "description": "Audio-only HD sound recorder for Vusani AI Studios. Capture studio playback, external tab audio, or microphone and download clean audio files.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
